@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  width: calc(100% - 10px);
+  height: calc(100vh - 10px);
+  justify-content: center;
+  align-items: center;
+  vertical-align: middle;
+}
+
+
+/* Ocultar las flechas del input number en Chrome, Safari, Edge */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.submitted-data {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
